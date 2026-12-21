@@ -115,7 +115,7 @@ document.getElementById('hero').style.backgroundImage="url('"+V[0].ph[0]+"')";
 document.getElementById('picks').innerHTML=V.filter(function(v){return v.top}).map(function(v){return '<li><b style="font-weight:400;color:#111">'+e(v.c)+' · '+e(v.l)+'</b>, '+aed(v.p)+'</li>'}).join('');
 document.getElementById('idx').innerHTML=V.map(function(v){return '<a href="#'+v.c+'"><span class="c">'+v.c+'</span><span>'+e(v.l)+'<br><span style="color:#6b6b6b;font-size:12.5px">'+v.b+' bed · '+v.s+' sqft</span></span><span>'+aed(v.p)+'</span></a>'}).join('');
 document.getElementById('villas').innerHTML=V.map(function(v,vi){
- var g=v.ph.slice(0,3).map(function(u,k){return '<img '+(k===0?'class="w" ':'')+'src="'+e(u)+'" alt="'+e(v.c)+' photo '+(k+1)+'" data-v="'+vi+'" data-i="'+k+'" loading="lazy">'}).join('');
+ var g=v.ph.slice(0,3).map(function(u,k){return '<img '+(k===0?'class="w" ':'')+'src="'+e(u)+'" alt="'+e(v.c)+' photo '+(k+1)+'" data-v="'+vi+'" data-i="'+k+'">'}).join('');
  return '<div class="hair"></div><div class="sec villa" id="'+v.c+'"><div class="sh"><span class="k">'+v.c+(v.top?' <span class="tp">Top pick</span>':'')+'</span><span class="k">'+v.ph.length+' photos</span></div>'+
  '<div class="gal">'+g+'</div><button class="more" data-v="'+vi+'" data-i="0">View all '+v.ph.length+' photos</button>'+
  '<h2 class="t1" style="margin-top:18px">'+e(v.n)+'</h2><div class="bld">'+e(v.l)+'</div><div class="short"></div>'+
